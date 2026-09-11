@@ -345,26 +345,7 @@ After starting the application:
 
 ---
 
-## 📸 Screenshots
 
-For the GitHub repository, add screenshots such as:
-
-```text
-docs/
-└── screenshots/
-    ├── login.png
-    ├── chat.png
-    ├── chat-history.png
-    └── code-block.png
-```
-
-Then reference them here, for example:
-
-```md
-![Gpt Chat](docs/screenshots/chat.png)
-```
-
----
 
 ## 📌 Future Improvements
 
@@ -398,7 +379,3 @@ Built as a full-stack AI chatbot project to demonstrate:
 - Modern frontend UX
 
 ---
-
-## 📄 License
-
-This project is intended as a personal portfolio/learning project. Add a license here if you decide to distribute the source code publicly.
