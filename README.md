@@ -1,4 +1,4 @@
-# Gpt — AI Conversational Chat Application
+# AI-powered-college-chatbot
 
 A full-stack AI chatbot built with **React, Node.js, Express, MongoDB, and Google Gemini**.  
 The application provides a ChatGPT-style conversational experience with authentication, persistent chat history, Markdown/code rendering, and backend security controls.
